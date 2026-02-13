@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Personal media (add your own photos and music)
+public/photos/*.jpg
+public/photos/*.jpeg
+public/photos/*.png
+public/photos/*.webp
+public/music/*.mp3
+public/music/*.wav
+public/music/*.ogg

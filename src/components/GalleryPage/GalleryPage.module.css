@@ -1,0 +1,63 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 1.5rem;
+  position: relative;
+  z-index: 1;
+  gap: 1.2rem;
+}
+
+.title {
+  font-size: clamp(1.8rem, 6vw, 3rem);
+  color: var(--white);
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.swiperWrapper {
+  width: 100%;
+  max-width: 600px;
+  flex: 0 1 auto;
+  overflow: hidden;
+}
+
+.swiper {
+  padding-bottom: 2rem;
+}
+
+.slide {
+  width: 260px;
+  max-width: 75vw;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.photo {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.button {
+  padding: 0.9rem 2.2rem;
+  font-size: clamp(1rem, 3vw, 1.2rem);
+  font-weight: 700;
+  color: var(--pink-dark);
+  background: var(--white);
+  border-radius: 50px;
+  box-shadow: 0 8px 30px rgba(233, 30, 107, 0.3);
+  transition: box-shadow 0.3s;
+}
+
+.button:hover {
+  box-shadow: 0 12px 40px rgba(233, 30, 107, 0.45);
+}
+
+/* Swiper pagination color override */
+.page :global(.swiper-pagination-bullet-active) {
+  background: var(--white);
+}

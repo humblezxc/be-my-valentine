@@ -1,0 +1,53 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 2rem;
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  gap: 1.5rem;
+}
+
+.greeting {
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  color: var(--white);
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.cursor {
+  animation: blink 0.7s step-end infinite;
+  font-weight: 300;
+  color: var(--white);
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.subtitle {
+  font-size: clamp(1rem, 3vw, 1.4rem);
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 400px;
+  font-weight: 500;
+}
+
+.button {
+  margin-top: 1rem;
+  padding: 1rem 2.5rem;
+  font-size: clamp(1rem, 3vw, 1.3rem);
+  font-weight: 700;
+  color: var(--pink-dark);
+  background: var(--white);
+  border-radius: 50px;
+  box-shadow: 0 8px 30px rgba(233, 30, 107, 0.3);
+  transition: box-shadow 0.3s;
+}
+
+.button:hover {
+  box-shadow: 0 12px 40px rgba(233, 30, 107, 0.45);
+}

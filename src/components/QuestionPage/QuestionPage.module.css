@@ -1,0 +1,57 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 2rem;
+  position: relative;
+  z-index: 1;
+  gap: 2rem;
+}
+
+.question {
+  font-size: clamp(1.8rem, 6vw, 3.5rem);
+  color: var(--white);
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.buttons {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.yesButton {
+  padding: 1rem 3rem;
+  font-size: clamp(1.2rem, 4vw, 1.6rem);
+  font-weight: 700;
+  color: var(--white);
+  background: linear-gradient(135deg, var(--pink) 0%, var(--pink-dark) 100%);
+  border-radius: 50px;
+  box-shadow: 0 8px 30px rgba(233, 30, 107, 0.4);
+  transition: box-shadow 0.3s;
+}
+
+.yesButton:hover {
+  box-shadow: 0 12px 40px rgba(233, 30, 107, 0.6);
+}
+
+.noButton {
+  padding: 0.7rem 1.8rem;
+  font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+  font-weight: 600;
+  color: var(--pink-dark);
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 50px;
+  transition: background 0.2s;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.noButton:hover {
+  background: rgba(255, 255, 255, 0.95);
+}

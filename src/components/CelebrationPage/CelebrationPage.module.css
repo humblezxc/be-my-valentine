@@ -1,0 +1,36 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 2rem;
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  gap: 1.2rem;
+}
+
+.emoji {
+  font-size: clamp(3rem, 10vw, 5rem);
+}
+
+.title {
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  color: var(--white);
+  text-shadow: 2px 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.message {
+  font-size: clamp(1.1rem, 3.5vw, 1.6rem);
+  color: rgba(255, 255, 255, 0.95);
+  max-width: 450px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.hearts {
+  font-size: clamp(1.5rem, 5vw, 2.5rem);
+  margin-top: 0.5rem;
+  letter-spacing: 0.3em;
+}
